@@ -1,0 +1,1 @@
+Loads an env schema from an HTTP URL, skips lines beginning with #, compares required variables against process.env, and emits sorted CSV output.
